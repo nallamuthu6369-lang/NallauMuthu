@@ -162,6 +162,10 @@ public abstract class Base_Class_ {
 		        Assert.fail("ERROR: Unable to get text from element. Exception: " + e.getMessage());
 		        return null; // required after fail()
 		    }
+		    
+		    
+		    
+		    
 		}
 		    
 		
