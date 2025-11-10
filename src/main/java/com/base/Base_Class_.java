@@ -157,7 +157,9 @@ public abstract class Base_Class_ {
 		 }
 	 protected static String gettext(WebElement element) {
 		    try {
+		    	System.out.println();
 		        return element.getText();
+		       
 		    } catch (Exception e) {
 		        Assert.fail("ERROR: Unable to get text from element. Exception: " + e.getMessage());
 		        return null; // required after fail()
